@@ -57,7 +57,7 @@ Telegram-бот для интернет-магазина **SharkStore**, нап�
 
 Если используете GitHub:
 
-git clone https://github.com/ivan-artemev24/python-bot
+git clone https://github.com/obs1dian0/sharkstore
 cd python-bot
 
 2. Создание и активация виртуального окружения
