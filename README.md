@@ -2,7 +2,6 @@
 
 ## 🔗 Ссылки
 * **Бот:** [@Shark2412bot](https://t.me/Shark2412bot)
-* **Презентация:** [Ссылка на презентацию](https://docs.google.com/presentation/d/1LVRVT8ydgMAG9JGE7qGSbkuwc3WnTf0csuOR_iLFI_w/edit?slide=id.g3d68dff0f08_2_75#slide=id.g3d68dff0f08_2_75)
 
 ## 📝 Описание проекта
 Telegram-бот для интернет-магазина **SharkStore**, написанный на Python с использованием библиотеки `aiogram 3`.
